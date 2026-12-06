@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bias Emas dari Berita AS</title>
+<style>
+:root{--bg:#f3f5f7;--s:#fff;--ink:#14202b;--mute:#5d6b78;--line:#d6dde3;--up:#17794a;--upbg:#dff3e8;--dn:#b3322b;--dnbg:#f9e0de;--fl:#e8ecef}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1820;--s:#18232d;--ink:#e8eef3;--mute:#93a2af;--line:#2b3946;--up:#5fd49a;--upbg:#14342a;--dn:#ff8a82;--dnbg:#3d1a18;--fl:#25313c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:900px;margin:0 auto;padding:20px 16px 48px}h1{font:700 26px Georgia,serif;margin:6px 0}
+.mute{color:var(--mute);font-size:14px}.bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+button{font:inherit;border:1px solid var(--line);background:var(--s);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:3px solid #a8780a;outline-offset:2px}
+.card{background:var(--s);border:1px solid var(--line);border-radius:10px;padding:16px}
+.res{padding:14px;border-radius:8px;background:var(--fl);margin:10px 0}.res.up{background:var(--upbg)}.res.dn{background:var(--dnbg)}
+.res b{display:block;font:700 20px Georgia,serif}.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute)}
+.p{padding:2px 9px;border-radius:999px;font-size:13px;background:var(--fl);white-space:nowrap}.p.up{background:var(--upbg);color:var(--up)}.p.dn{background:var(--dnbg);color:var(--dn)}
+h2{font:700 18px Georgia,serif;margin:18px 0 6px}li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Bias Emas dari Berita AS</h1>
+<div class="mute" id="upd">Memuat data...</div>
+<div class="bar" id="btns" role="group" aria-label="Pilih berita"></div>
+<div class="card" id="out"></div>
+<p class="mute">Penilaian otomatis dengan aturan sederhana (selisih Actual vs Forecast), bukan ramalan dan bukan sinyal trading. Konteks seperti DXY, yield, dan keputusan The Fed tidak ikut dihitung. Bukan nasihat keuangan.</p>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const wib=s=>s?new Date(s).toLocaleString('id-ID',{timeZone:'Asia/Jakarta',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' WIB':'-';
+let D=null;
+function show(k){
+  document.querySelectorAll('#btns button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));
+  const g=D.groups[k],o=$('#out');o.replaceChildren();
+  o.append(el('div','mute','Rilis '+wib(g.released)+(g.next?'. Rilis berikutnya '+wib(g.next):'')));
+  const sc=g.verdict.score,r=el('div','res '+(sc>=20?'up':sc<=-20?'dn':''));
+  r.append(el('b','',g.verdict.label.charAt(0).toUpperCase()+g.verdict.label.slice(1)+' untuk emas'));
+  r.append(el('span','','Skor '+(sc>0?'+':'')+sc+' dari -100 sampai +100.'+(g.verdict.main?' Data utama: '+g.verdict.main+'.':'')+(g.verdict.support?' Pendukung: '+g.verdict.support+'.':'')));
+  o.append(r,el('h2','','Kenapa begitu?'));
+  const ul=el('ul');g.reasons.forEach(t=>ul.append(el('li','',t)));o.append(ul,el('h2','','Rincian data'));
+  const w=el('div','wrap'),t=el('table'),h=el('tr');
+  ['Data','Peran','Forecast','Previous','Actual','Bias emas'].forEach(x=>h.append(el('th','',x)));t.append(h);
+  g.rows.forEach(x=>{const tr=el('tr');
+    [x.event,x.role==='m'?'Utama':'Pendukung',x.forecast,x.previous,x.actual].forEach(v=>tr.append(el('td','',v)));
+    const td=el('td');td.append(el('span','p '+(x.bias==='bullish'?'up':x.bias==='bearish'?'dn':''),x.bias));tr.append(td);t.append(tr)});
+  w.append(t);o.append(w);
+}
+fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;$('#upd').textContent='Diperbarui '+wib(d.updated)+'. Sumber: '+d.source+'.';
+  const ks=Object.keys(d.groups).sort((a,b)=>d.groups[b].released.localeCompare(d.groups[a].released));
+  ks.forEach(k=>{const b=el('button','',d.groups[k].name);b.dataset.k=k;b.setAttribute('aria-pressed','false');b.onclick=()=>show(k);$('#btns').append(b)});
+  if(ks.length)show(ks[0]);
+}).catch(()=>{$('#upd').textContent='Data belum tersedia. Jalankan workflow sekali, atau buka lewat GitHub Pages (bukan langsung dari file).'});
+</script>
+</body>
+</html>

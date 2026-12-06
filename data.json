@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T14:27:14.503679+00:00",
- "source": "FRED (Actual, Previous) + Forecast manual",
+ "updated": "2026-12-06T16:59:24.483720+00:00",
+ "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
    "name": "NFP",
@@ -57,6 +57,27 @@
     "Non Farm Payrolls: Actual -6 vs Previous 144 (Forecast belum diisi), artinya pasar kerja lebih lemah dari angka sebelumnya, peluang pemangkasan bunga naik, dolar cenderung melemah.",
     "Average Hourly Earnings MoM: Actual 0.21 vs Previous 0.37 (Forecast belum diisi), artinya upah naik lebih lambat dari angka sebelumnya, tekanan inflasi turun, dolar cenderung melemah.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "extra": [
+    {
+     "label": "Participation Rate",
+     "value": "61.80%",
+     "prev": "61.90%",
+     "period": "2026-11"
+    },
+    {
+     "label": "JOLTS (lowongan kerja)",
+     "value": "7.74 juta",
+     "prev": "7.53 juta",
+     "period": "2026-10"
+    },
+    {
+     "label": "Revisi NFP bulan lalu",
+     "value": "-21 ribu",
+     "prev": "",
+     "period": "2026-10"
+    }
    ]
   },
   "claims": {
@@ -87,6 +108,29 @@
    "reasons": [
     "Initial Jobless Claims: Actual 181000 vs Previous 191000 (Forecast belum diisi), artinya pasar kerja lebih kuat dari angka sebelumnya, The Fed punya alasan menahan bunga tinggi, dolar cenderung menguat.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "Initial Jobless Claims",
+     "date": "2026-12-10T13:30:00+00:00",
+     "previous": "181000",
+     "forecast": "193000",
+     "lean": "bearish",
+     "why": "dua rilis terakhir turun terus, tapi Forecast (193000) tidak lebih rendah dari data terakhir (181000)",
+     "scen": {
+      "hi": "198790",
+      "lo": "187210",
+      "above": {
+       "bias": "bullish",
+       "why": "pasar kerja lebih lemah dari perkiraan, peluang pemangkasan bunga naik, dolar cenderung melemah"
+      },
+      "below": {
+       "bias": "bearish",
+       "why": "pasar kerja lebih kuat dari perkiraan, The Fed punya alasan menahan bunga tinggi, dolar cenderung menguat"
+      }
+     }
+    }
    ]
   },
   "cpi": {
@@ -131,6 +175,49 @@
     "CPI MoM: Actual 0.35 vs Previous 0.649 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Core CPI MoM: Actual 0.296 vs Previous 0.335 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "CPI MoM",
+     "date": "2026-12-10T13:30:00+00:00",
+     "previous": "0.35",
+     "forecast": "-0.1",
+     "lean": "netral",
+     "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+     "scen": {
+      "hi": "-0.097",
+      "lo": "-0.103",
+      "above": {
+       "bias": "bearish",
+       "why": "inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik"
+      },
+      "below": {
+       "bias": "bullish",
+       "why": "inflasi lebih dingin dari perkiraan, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun"
+      }
+     }
+    },
+    {
+     "event": "Core CPI MoM",
+     "date": "2026-12-10T13:30:00+00:00",
+     "previous": "0.296",
+     "forecast": "0.2",
+     "lean": "netral",
+     "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+     "scen": {
+      "hi": "0.206",
+      "lo": "0.194",
+      "above": {
+       "bias": "bearish",
+       "why": "inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik"
+      },
+      "below": {
+       "bias": "bullish",
+       "why": "inflasi lebih dingin dari perkiraan, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun"
+      }
+     }
+    }
    ]
   },
   "ppi": {
@@ -161,6 +248,16 @@
    "reasons": [
     "PPI MoM: Actual 0.348 vs Previous 1.408 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "PPI MoM",
+     "date": "2026-12-15T13:30:00+00:00",
+     "previous": "0.348",
+     "forecast": null,
+     "lean": null
+    }
    ]
   },
   "pce": {
@@ -205,11 +302,28 @@
     "PCE Price Index MoM: Actual 0.318 vs Previous 0.5 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Core PCE Price Index MoM: Actual 0.293 vs Previous 0.325 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "PCE Price Index MoM",
+     "date": "2026-12-23T13:30:00+00:00",
+     "previous": "0.318",
+     "forecast": null,
+     "lean": null
+    },
+    {
+     "event": "Core PCE Price Index MoM",
+     "date": "2026-12-23T13:30:00+00:00",
+     "previous": "0.293",
+     "forecast": null,
+     "lean": null
+    }
    ]
   },
   "gdp": {
    "name": "GDP",
-   "released": "2026-10-29T13:30:00+00:00",
+   "released": "2026-10-29T12:30:00+00:00",
    "next": "2026-12-23T13:30:00+00:00",
    "verdict": {
     "label": "condong bearish kuat",
@@ -235,6 +349,16 @@
    "reasons": [
     "GDP Growth Rate QoQ: Actual 3.4 vs Previous 2.2 (Forecast belum diisi), artinya ekonomi atau konsumsi lebih kuat dari angka sebelumnya, mendukung dolar dan yield.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "GDP Growth Rate QoQ",
+     "date": "2026-12-23T13:30:00+00:00",
+     "previous": "4.3",
+     "forecast": null,
+     "lean": null
+    }
    ]
   },
   "retail": {
@@ -265,7 +389,25 @@
    "reasons": [
     "Retail Sales MoM: Actual 0.212 vs Previous 0.828 (Forecast belum diisi), artinya ekonomi atau konsumsi lebih lemah dari angka sebelumnya, memperkuat ekspektasi pemangkasan bunga.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+   ],
+   "rough": true,
+   "upcoming": [
+    {
+     "event": "Retail Sales MoM",
+     "date": "2026-12-16T13:30:00+00:00",
+     "previous": "0.212",
+     "forecast": null,
+     "lean": null
+    }
    ]
   }
+ },
+ "scoreboard": {
+  "benar": 0,
+  "salah": 0,
+  "netral": 0,
+  "tanpa": 0,
+  "persen": null,
+  "log": []
  }
 }

@@ -1,7 +1,7 @@
 name: update-data
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/30 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
       - name: Ambil data dan hitung bias
         run: python update_data.py
         env:
-          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: Simpan jika berubah
         run: |
           git config user.name "update-bot"

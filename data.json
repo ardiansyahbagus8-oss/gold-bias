@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:35:49.992783+00:00",
+ "updated": "2026-12-08T03:57:35.274949+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -83,7 +83,7 @@
   "claims": {
    "name": "Jobless Claims",
    "released": "2026-12-03T13:30:00+00:00",
-   "next": "2026-12-10T13:30:00+00:00",
+   "next": "2027-06-10T12:30:00+00:00",
    "verdict": {
     "label": "condong bearish kuat",
     "score": -50,
@@ -113,23 +113,10 @@
    "upcoming": [
     {
      "event": "Initial Jobless Claims",
-     "date": "2026-12-10T13:30:00+00:00",
+     "date": "2027-06-10T12:30:00+00:00",
      "previous": "181000",
-     "forecast": "193000",
-     "lean": "bearish",
-     "why": "dua rilis terakhir turun terus, tapi Forecast (193000) tidak lebih rendah dari data terakhir (181000)",
-     "scen": {
-      "hi": "198790",
-      "lo": "187210",
-      "above": {
-       "bias": "bullish",
-       "why": "pasar kerja lebih lemah dari perkiraan, peluang pemangkasan bunga naik, dolar cenderung melemah"
-      },
-      "below": {
-       "bias": "bearish",
-       "why": "pasar kerja lebih kuat dari perkiraan, The Fed punya alasan menahan bunga tinggi, dolar cenderung menguat"
-      }
-     }
+     "forecast": null,
+     "lean": null
     }
    ]
   },

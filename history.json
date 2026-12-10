@@ -4,31 +4,37 @@
    "event": "Initial Jobless Claims",
    "date": "2026-12-10",
    "created": "2026-12-06T16:59:24.483720+00:00",
-   "actual": null,
+   "actual": 193000.0,
    "forecast": 192000.0,
    "previous": 181000.0,
    "guess": -1,
-   "why": "dua rilis terakhir turun terus, tapi Forecast (192000) tidak lebih rendah dari data terakhir (181000)"
+   "why": "dua rilis terakhir turun terus, tapi Forecast (192000) tidak lebih rendah dari data terakhir (181000)",
+   "outcome": 0,
+   "result": "netral"
   },
   "CPI MoM|2026-12-10": {
    "event": "CPI MoM",
    "date": "2026-12-10",
    "created": "2026-12-06T16:59:24.483720+00:00",
-   "actual": null,
+   "actual": -0.083,
    "forecast": -0.1,
    "previous": 0.3502845690429357,
    "guess": 0,
-   "why": "tidak ada pola tren yang jelas, jadi tidak menebak"
+   "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+   "outcome": 1,
+   "result": "tanpa tebakan"
   },
   "Core CPI MoM|2026-12-10": {
    "event": "Core CPI MoM",
    "date": "2026-12-10",
    "created": "2026-12-06T16:59:24.483720+00:00",
-   "actual": null,
+   "actual": 0.245,
    "forecast": 0.2,
    "previous": 0.2962560785609636,
    "guess": 0,
-   "why": "tidak ada pola tren yang jelas, jadi tidak menebak"
+   "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+   "outcome": 1,
+   "result": "tanpa tebakan"
   }
  }
 }

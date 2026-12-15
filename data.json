@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:22:10.657321+00:00",
+ "updated": "2026-12-15T10:55:40.568307+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -179,7 +179,7 @@
   "ppi": {
    "name": "PPI",
    "released": "2026-11-13T13:30:00+00:00",
-   "next": "2026-12-15T13:30:00+00:00",
+   "next": null,
    "verdict": {
     "label": "condong bullish kuat",
     "score": 50,
@@ -205,29 +205,7 @@
     "PPI MoM: Actual 0.348 vs Previous 1.408 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
    ],
-   "rough": true,
-   "upcoming": [
-    {
-     "event": "PPI MoM",
-     "date": "2026-12-15T13:30:00+00:00",
-     "previous": "0.348",
-     "forecast": "-0.2",
-     "lean": "netral",
-     "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
-     "scen": {
-      "hi": "-0.194",
-      "lo": "-0.206",
-      "above": {
-       "bias": "bearish",
-       "why": "inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik"
-      },
-      "below": {
-       "bias": "bullish",
-       "why": "inflasi lebih dingin dari perkiraan, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun"
-      }
-     }
-    }
-   ]
+   "rough": true
   },
   "pce": {
    "name": "PCE",

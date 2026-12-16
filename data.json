@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:55:51.198623+00:00",
+ "updated": "2026-12-16T15:48:02.103023+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -309,12 +309,12 @@
   },
   "retail": {
    "name": "Retail Sales",
-   "released": "2026-11-17T13:30:00+00:00",
+   "released": "2026-12-16T13:30:00+00:00",
    "next": null,
    "verdict": {
-    "label": "condong bullish kuat",
-    "score": 100,
-    "main": "bullish kuat",
+    "label": "campuran atau netral",
+    "score": 0,
+    "main": "netral",
     "support": null
    },
    "rows": [
@@ -322,30 +322,41 @@
      "event": "Retail Sales MoM",
      "role": "m",
      "impact": "High",
-     "forecast": "-",
-     "previous": "0.828",
-     "actual": "0.212",
-     "bias": "bullish",
-     "lvl": 2,
+     "forecast": "0",
+     "previous": "0.287",
+     "actual": "0.006",
+     "bias": "netral",
+     "lvl": 0,
      "weight": 2,
-     "why": "ekonomi atau konsumsi lebih lemah dari angka sebelumnya, memperkuat ekspektasi pemangkasan bunga",
-     "basis": "previous"
+     "why": "sesuai perkiraan, reaksi biasanya terbatas",
+     "basis": "forecast"
     }
    ],
    "reasons": [
-    "Retail Sales MoM: Actual 0.212 vs Previous 0.828 (Forecast belum diisi), artinya ekonomi atau konsumsi lebih lemah dari angka sebelumnya, memperkuat ekspektasi pemangkasan bunga.",
-    "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
+    "Semua angka sesuai pembanding, jadi tidak ada pemicu arah yang jelas."
    ],
-   "rough": true
+   "rough": false
   }
  },
  "scoreboard": {
   "benar": 0,
   "salah": 0,
   "netral": 1,
-  "tanpa": 3,
+  "tanpa": 4,
   "persen": null,
   "log": [
+   {
+    "event": "Retail Sales MoM",
+    "date": "2026-12-16",
+    "created": "2026-12-13T08:04:08.142215+00:00",
+    "actual": 0.006,
+    "forecast": 0.0,
+    "previous": 0.21201735247515785,
+    "guess": 0,
+    "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+    "outcome": 0,
+    "result": "tanpa tebakan"
+   },
    {
     "event": "PPI MoM",
     "date": "2026-12-15",

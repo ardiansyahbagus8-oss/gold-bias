@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:47:30.267555+00:00",
+ "updated": "2026-12-23T00:07:22.833075+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -209,7 +209,7 @@
   "pce": {
    "name": "PCE",
    "released": "2026-11-25T13:30:00+00:00",
-   "next": "2026-12-23T13:30:00+00:00",
+   "next": null,
    "verdict": {
     "label": "condong bullish kuat",
     "score": 100,
@@ -249,41 +249,12 @@
     "Core PCE Price Index MoM: Actual 0.293 vs Previous 0.325 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
    ],
-   "rough": true,
-   "upcoming": [
-    {
-     "event": "PCE Price Index MoM",
-     "date": "2026-12-23T13:30:00+00:00",
-     "previous": "0.318",
-     "forecast": null,
-     "lean": null
-    },
-    {
-     "event": "Core PCE Price Index MoM",
-     "date": "2026-12-23T13:30:00+00:00",
-     "previous": "0.293",
-     "forecast": "0.2",
-     "lean": "netral",
-     "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
-     "scen": {
-      "hi": "0.206",
-      "lo": "0.194",
-      "above": {
-       "bias": "bearish",
-       "why": "inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik"
-      },
-      "below": {
-       "bias": "bullish",
-       "why": "inflasi lebih dingin dari perkiraan, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun"
-      }
-     }
-    }
-   ]
+   "rough": true
   },
   "gdp": {
    "name": "GDP",
    "released": "2026-10-29T12:30:00+00:00",
-   "next": "2026-12-23T13:30:00+00:00",
+   "next": null,
    "verdict": {
     "label": "condong bearish kuat",
     "score": -100,
@@ -309,29 +280,7 @@
     "GDP Growth Rate QoQ: Actual 3.4 vs Previous 2.2 (Forecast belum diisi), artinya ekonomi atau konsumsi lebih kuat dari angka sebelumnya, mendukung dolar dan yield.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
    ],
-   "rough": true,
-   "upcoming": [
-    {
-     "event": "GDP Growth Rate QoQ",
-     "date": "2026-12-23T13:30:00+00:00",
-     "previous": "4.3",
-     "forecast": "4.3",
-     "lean": "netral",
-     "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
-     "scen": {
-      "hi": "4.429",
-      "lo": "4.171",
-      "above": {
-       "bias": "bearish",
-       "why": "ekonomi atau konsumsi lebih kuat dari perkiraan, mendukung dolar dan yield"
-      },
-      "below": {
-       "bias": "bullish",
-       "why": "ekonomi atau konsumsi lebih lemah dari perkiraan, memperkuat ekspektasi pemangkasan bunga"
-      }
-     }
-    }
-   ]
+   "rough": true
   },
   "retail": {
    "name": "Retail Sales",

@@ -86,11 +86,13 @@
    "event": "Core PCE Price Index MoM",
    "date": "2026-12-23",
    "created": "2026-12-20T07:31:32.521992+00:00",
-   "actual": null,
+   "actual": 0.246,
    "forecast": 0.2,
    "previous": 0.29252495627400954,
    "guess": 0,
-   "why": "tidak ada pola tren yang jelas, jadi tidak menebak"
+   "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+   "outcome": 1,
+   "result": "tanpa tebakan"
   },
   "GDP Growth Rate QoQ|2026-12-23": {
    "event": "GDP Growth Rate QoQ",

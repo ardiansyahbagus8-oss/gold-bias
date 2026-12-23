@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:22:59.896780+00:00",
+ "updated": "2026-12-23T14:11:04.133457+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -208,12 +208,12 @@
   },
   "pce": {
    "name": "PCE",
-   "released": "2026-11-25T13:30:00+00:00",
+   "released": "2026-12-23T13:30:00+00:00",
    "next": null,
    "verdict": {
-    "label": "condong bullish kuat",
-    "score": 100,
-    "main": "bullish kuat",
+    "label": "campuran atau netral",
+    "score": 0,
+    "main": "netral",
     "support": null
    },
    "rows": [
@@ -222,8 +222,8 @@
      "role": "m",
      "impact": "High",
      "forecast": "-",
-     "previous": "0.5",
-     "actual": "0.318",
+     "previous": "0.337",
+     "actual": "0.056",
      "bias": "bullish",
      "lvl": 2,
      "weight": 2,
@@ -234,19 +234,19 @@
      "event": "Core PCE Price Index MoM",
      "role": "m",
      "impact": "High",
-     "forecast": "-",
-     "previous": "0.325",
-     "actual": "0.293",
-     "bias": "bullish",
-     "lvl": 1,
+     "forecast": "0.2",
+     "previous": "0.313",
+     "actual": "0.246",
+     "bias": "bearish",
+     "lvl": 2,
      "weight": 2,
-     "why": "inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun",
-     "basis": "previous"
+     "why": "inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik",
+     "basis": "forecast"
     }
    ],
    "reasons": [
-    "PCE Price Index MoM: Actual 0.318 vs Previous 0.5 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
-    "Core PCE Price Index MoM: Actual 0.293 vs Previous 0.325 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
+    "PCE Price Index MoM: Actual 0.056 vs Previous 0.337 (Forecast belum diisi), artinya inflasi lebih dingin dari angka sebelumnya, ruang pelonggaran bunga terbuka, dolar dan yield cenderung turun.",
+    "Core PCE Price Index MoM: Actual 0.246 vs Forecast 0.2, artinya inflasi lebih panas dari perkiraan, The Fed sulit menurunkan bunga, dolar dan yield cenderung naik.",
     "Catatan: sebagian data dibandingkan dengan angka Previous karena Forecast belum diisi di forecast.json, jadi hasilnya lebih kasar."
    ],
    "rough": true
@@ -317,9 +317,21 @@
   "benar": 0,
   "salah": 0,
   "netral": 1,
-  "tanpa": 5,
+  "tanpa": 6,
   "persen": null,
   "log": [
+   {
+    "event": "Core PCE Price Index MoM",
+    "date": "2026-12-23",
+    "created": "2026-12-20T07:31:32.521992+00:00",
+    "actual": 0.246,
+    "forecast": 0.2,
+    "previous": 0.29252495627400954,
+    "guess": 0,
+    "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+    "outcome": 1,
+    "result": "tanpa tebakan"
+   },
    {
     "event": "Initial Jobless Claims",
     "date": "2026-12-17",

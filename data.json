@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:59:01.920319+00:00",
+ "updated": "2026-12-24T14:44:23.771594+00:00",
  "source": "FRED (Actual, Previous) + Forecast dari feed kalender atau forecast.json",
  "groups": {
   "nfp": {
@@ -82,7 +82,7 @@
   },
   "claims": {
    "name": "Jobless Claims",
-   "released": "2026-12-17T13:30:00+00:00",
+   "released": "2026-12-24T13:30:00+00:00",
    "next": "2026-12-31T13:30:00+00:00",
    "verdict": {
     "label": "condong bearish kuat",
@@ -95,8 +95,8 @@
      "event": "Initial Jobless Claims",
      "role": "m",
      "impact": "Medium",
-     "forecast": "195000",
-     "previous": "195000",
+     "forecast": "190000",
+     "previous": "181000",
      "actual": "181000",
      "bias": "bearish",
      "lvl": 1,
@@ -106,7 +106,7 @@
     }
    ],
    "reasons": [
-    "Initial Jobless Claims: Actual 181000 vs Forecast 195000, artinya pasar kerja lebih kuat dari perkiraan, The Fed punya alasan menahan bunga tinggi, dolar cenderung menguat."
+    "Initial Jobless Claims: Actual 181000 vs Forecast 190000, artinya pasar kerja lebih kuat dari perkiraan, The Fed punya alasan menahan bunga tinggi, dolar cenderung menguat."
    ],
    "rough": false,
    "upcoming": [
@@ -304,9 +304,21 @@
   "benar": 0,
   "salah": 0,
   "netral": 1,
-  "tanpa": 6,
+  "tanpa": 7,
   "persen": null,
   "log": [
+   {
+    "event": "Initial Jobless Claims",
+    "date": "2026-12-24",
+    "created": "2026-12-20T07:31:32.521992+00:00",
+    "actual": 181000.0,
+    "forecast": 190000.0,
+    "previous": 181000.0,
+    "guess": 0,
+    "why": "tidak ada pola tren yang jelas, jadi tidak menebak",
+    "outcome": -1,
+    "result": "tanpa tebakan"
+   },
    {
     "event": "Core PCE Price Index MoM",
     "date": "2026-12-23",
